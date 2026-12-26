@@ -1,0 +1,5 @@
+numpy
+pillow>=10.1
+opencv-python-headless>=4.9
+resvg-py>=0.1.8
+uharfbuzz>=0.40

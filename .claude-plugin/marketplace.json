@@ -1,0 +1,13 @@
+{
+  "name": "bangla-reel",
+  "owner": {
+    "name": "ehealthcaresolutionsbd"
+  },
+  "plugins": [
+    {
+      "name": "bangla-reel",
+      "source": "./",
+      "description": "Turn a raw talking-head video into a premium Bangla reel."
+    }
+  ]
+}

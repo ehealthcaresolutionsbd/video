@@ -1,0 +1,17 @@
+{
+  "name": "bangla-reel",
+  "version": "1.1.0",
+  "description": "Turn a raw talking-head video into a premium Bangla reel: kinetic text, motion graphics, text behind the speaker, sound effects.",
+  "license": "MIT",
+  "keywords": [
+    "video",
+    "reels",
+    "bangla",
+    "captions"
+  ],
+  "author": {
+    "name": "ehealthcaresolutionsbd"
+  },
+  "homepage": "https://github.com/ehealthcaresolutionsbd/video",
+  "repository": "https://github.com/ehealthcaresolutionsbd/video"
+}
