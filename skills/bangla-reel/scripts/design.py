@@ -4,6 +4,8 @@
    python design.py history                                      what the last videos used"""
 import csv, hashlib, json, os, random, re, sys, time
 from pathlib import Path
+for _o in (sys.stdout, sys.stderr):             # Bangla in a Windows console
+    if hasattr(_o, "reconfigure"): _o.reconfigure(encoding="utf-8", errors="replace")
 DATA = Path(__file__).resolve().parent.parent / "assets/data/directions.csv"
 STORE = Path(os.environ.get("BANGLA_REEL_HISTORY", Path.home() / ".bangla-reel/history.json"))
 KEYS = ("design", "background", "icon_style", "motion", "anim", "font"); KEEP, RECENT = 30, 4

@@ -1,6 +1,8 @@
 """End-to-end check on a synthetic clip: prepare, check, preview, render. python tests/smoke.py OUTDIR"""
 import json, os, subprocess, sys
 from pathlib import Path
+for _o in (sys.stdout, sys.stderr):             # Bangla in a Windows console
+    if hasattr(_o, "reconfigure"): _o.reconfigure(encoding="utf-8", errors="replace")
 S = Path(__file__).resolve().parent.parent / "skills/bangla-reel/scripts"; O = Path(sys.argv[1]).resolve(); O.mkdir(parents=True, exist_ok=True); J = O / "job"
 os.environ["BANGLA_REEL_HISTORY"] = str(O / "history.json")
 def run(*c):
@@ -19,4 +21,5 @@ run(sys.executable, S / "design.py", "suggest", "মধু honey")
 run(sys.executable, S / "render.py", J, O / "plan.json", "--check", "--sheet"); run(sys.executable, S / "render.py", J, O / "plan.json", "--out", O / "reel.mp4")
 d = json.loads(subprocess.run(["ffprobe", "-v", "error", "-print_format", "json", "-show_streams", str(O / "reel.mp4")], capture_output=True, text=True).stdout)["streams"]
 assert (d[0]["width"], d[0]["height"]) == (1080, 1920) and all(abs(float(s["duration"]) - 6) < .1 for s in d), d
+run("ffmpeg", "-y", "-v", "error", "-i", O / "reel.mp4", "-vf", "fps=1,scale=270:-1,tile=6x1", "-frames:v", "1", O / "reel.jpg")
 print("SMOKE TEST OK on", sys.platform)
