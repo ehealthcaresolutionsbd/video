@@ -4,7 +4,7 @@
 
 *Give Claude a raw talking-head video and an SRT; get back a finished 1080×1920 Bangla reel. Free, open source, no API key.*
 
-![demo](docs/demo.gif)
+![looks](docs/looks.gif)
 
 ![scenes](docs/scenes.jpg)
 
@@ -12,7 +12,7 @@
 
 একই টেমপ্লেট বারবার না। ভিডিওর বিষয় দেখে Claude নতুন আইকন আঁকে, সেগুলো আসল জিনিসের মতো নড়ে, আর কার্ড, ব্যাকগ্রাউন্ড ও অ্যানিমেশন বদলায়। রং সব ভিডিওতে একই থাকে: সোনালি লেখা আর সিনেমাটিক কালার, চাইলে নিজের ব্র্যান্ডের রং। আগের ভিডিওর সাথে মিলে গেলে সতর্ক করে।
 
-![three looks](docs/looks.gif)
+
 
 ## কী কী করে
 
